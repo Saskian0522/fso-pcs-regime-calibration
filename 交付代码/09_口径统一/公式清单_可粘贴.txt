@@ -1,0 +1,65 @@
+论文公式清单（用于 Word 公式输入）
+==============================================
+
+使用方法：
+  1. 在 Word 中按 Alt + =  打开公式框
+  2. 点公式工具栏左上角，把输入模式切到 “LaTeX”
+  3. 复制下面某一条，粘贴进公式框
+  4. 按回车（或点“转换”），即自动变成公式
+  5. 如需编号：公式末尾输入 #(5) 再回车，编号自动右对齐
+
+==============================================
+
+【(1)】
+\Phi_n(\kappa)=0.033\,C_n^2\,(\kappa^2+\kappa_0^2)^{-11/6}\exp(-\kappa^2/\kappa_m^2),\quad \kappa_0=\frac{2\pi}{L_0},\ \kappa_m=\frac{5.92}{l_0}
+
+【(2)】
+r_0=\left[0.423\,k^2\int_0^L C_n^2(z)\,\mathrm{d}z\right]^{-3/5},\qquad k=\frac{2\pi}{\lambda}
+
+【(3)】
+\eta_c=\frac{\left|\iint E_r(\mathbf{r})\,U_{01}^{*}(\mathbf{r})\,\mathrm{d}^2\mathbf{r}\right|^2}{\iint|E_r|^2\mathrm{d}^2\mathbf{r}\cdot\iint|U_{01}|^2\mathrm{d}^2\mathbf{r}}
+
+【(4)】
+\gamma_t=10\log_{10}\frac{(\eta_c P_r R)^2}{2\sigma_n^2}
+
+【(5)】
+R=H-(1-r_{\mathrm{FEC}})\log_2 M
+
+【(6)】
+P_X(x)=\frac{\exp(-\nu|x|^2)}{\sum_{x'}\exp(-\nu|x'|^2)},\qquad H(X)=-\sum_{x}P_X(x)\log_2 P_X(x)
+
+【(7)】
+I(X;Y)=\sum_{x}\sum_{y}P_X(x)P_{Y|X}(y|x)\log_2\frac{P_{Y|X}(y|x)}{\sum_{x'}P_X(x')P_{Y|X}(y|x')}
+
+【(8)】
+h_{\mathrm{ach}}(\gamma)=\eta\log_2(1+\gamma),\qquad \eta=0.973
+
+【(9)】
+R_{\mathrm{ach}}(\gamma)=\max_{(M,H)\in\mathcal{S}}\{H-(1-r_{\mathrm{FEC}})\log_2 M\}
+
+【(10)】
+H\le r_{\mathrm{FEC}}\log_2 M,\qquad R_{\max}=(2r_{\mathrm{FEC}}-1)\log_2 M
+
+【(11)】
+z_t=\sigma(W_z[h_{t-1},x_t]+b_z),\qquad r_t=\sigma(W_r[h_{t-1},x_t]+b_r)
+
+【(12)】
+\tilde{h}_t=\tanh(W_h[r_t\odot h_{t-1},x_t]+b_h),\qquad h_t=(1-z_t)\odot h_{t-1}+z_t\odot\tilde{h}_t
+
+【(13)】
+\mathrm{RMSE}=\sqrt{\frac{1}{N}\sum_{i=1}^{N}(\mu_i-t_i)^2}
+
+【(14)】
+\mathrm{MAE}=\frac{1}{N}\sum_{i=1}^{N}|\mu_i-t_i|
+
+【(15)】
+m=m_q(\ell),\qquad \gamma_{\mathrm{th}}(t)=\mu(t)-m_q(\ell)
+
+【(16)】
+(M^{*},H^{*})=\arg\max_{(M,H)\in\mathcal{S}}\{H-(1-r_{\mathrm{FEC}})\log_2 M\}\quad\mathrm{s.t.}\ I_{M,H}(t)\ge H-(1-r_{\mathrm{FEC}})\log_2 M
+
+【(17)】
+I_t=1\ \ \mathrm{if}\ I_{M^{*},H^{*}}(t)\ge R^{*};\qquad I_t=0\ \ \mathrm{otherwise}
+
+【(18)】
+G=\frac{1}{N}\sum_{t=1}^{N}I_t R^{*}

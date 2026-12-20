@@ -1,0 +1,6 @@
+﻿Regime,Per-regime calibration margin/dB,Measured coverage rate (%),Goodput (bit per complex symbol),Whole-frame failure rate (%),Efficiency relative to Genie/%
+Weak,0.39,86.3,6.024,1.1,99.2
+Moderate,3.675,90.7,3.283,7.8,74.0
+Strong,3.035,88.5,1.762,17.4,70.8
+Very strong,1.471,87.0,0.990,37.8,85.3
+Overall,—,88.1,3.015,16.0,85.2

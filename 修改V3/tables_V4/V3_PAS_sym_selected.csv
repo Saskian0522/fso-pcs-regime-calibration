@@ -1,0 +1,2 @@
+qPCS,qMCS,validationSuccessDiff_pp,PCS_validationGoodput,MCS_validationGoodput,selectionRule
+0.9,0.82,0.11574074074074,2.41975308641977,2.06662808641975,independent validation-goodput maxima; success difference within 1.5 pp

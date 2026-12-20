@@ -1,0 +1,43 @@
+arms:
+           nTotal  nOK    succPct   goodput
+arm                                        
+pcs_bo        540  332  61.481481  2.406481
+pcs_nobo      540  222  41.111111  1.891049
+mcs_bo        540  329  60.925926  2.032407
+mcs_nobo      540  240  44.444444  1.613642
+shape_pcs     408  322  78.921569  2.677696
+shape_mcs     408  304  74.509804  2.477533
+cont_pcs      472  329  69.703390  2.738701
+quant_pcs      79   34  43.037975  1.443038
+
+2x2 goodput:
+  pcs_nobo=1.891049, pcs_bo=2.406481, mcs_nobo=1.613642, mcs_bo=2.032407
+2x2 success (%):
+  pcs_nobo=41.1111, pcs_bo=61.4815, mcs_nobo=44.4444, mcs_bo=60.9259
+
+effects (bit/sym, % of total, % of PCS effect):
+                 effect       abs  pct_total    pct_pcs
+            method(MCS)  0.418765  52.818437        NaN
+            method(PCS)  0.515432  65.010900        NaN
+          PCS_vs_MCS_BO  0.374074  47.181563 100.000000
+                shaping  0.200163  25.246396  53.509027
+            granularity -0.027601  -3.481266  -7.378445
+               residual  0.201512  25.416433  53.869417
+            interaction  0.096667  12.192463        NaN
+total(MCS_noBO->PCS_BO)  0.792840 100.000000        NaN
+
+shaping: 0.200163 (shape_pcs=2.677696, shape_mcs=2.477533, n_pcs=408, n_mcs=408)
+granularity: -0.027601 (cont_pcs=1.624204, quant2_pcs=1.651805, n_common=314, n_cont=472, n_quant2=314)
+residual: 0.201512
+interaction: 0.096667
+total: 0.792840; pcs_eff=0.374074; method_pcs=0.515432; method_mcs=0.418765
+
+cluster-bootstrap 95% CIs for the four-arm goodputs and method gains:
+           interval    point  ci95_lo  ci95_hi
+           pcs_nobo 1.891049 1.036412 2.810193
+             pcs_bo 2.406481 1.613272 3.224074
+           mcs_nobo 1.613642 0.967344 2.297903
+             mcs_bo 2.032407 1.414935 2.654636
+    PCS_method_gain 0.515582 0.315424 0.725926
+    MCS_method_gain 0.418945 0.261790 0.587346
+PCS_minus_MCS_at_BO 0.373136 0.170370 0.594940

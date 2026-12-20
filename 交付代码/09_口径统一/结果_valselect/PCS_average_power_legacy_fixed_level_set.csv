@@ -1,0 +1,5 @@
+﻿level_code,level,n_frames_with_selected_config,mean_symbol_energy_relative_to_unit_power_MCS,source
+1,weak,135,0.2496,"pcs_bo q=0.77, 540-frame test set"
+2,moderate,135,0.1655,"pcs_bo q=0.77, 540-frame test set"
+3,strong,120,0.0932,"pcs_bo q=0.77, 540-frame test set"
+4,very strong,93,0.0803,"pcs_bo q=0.77, 540-frame test set"

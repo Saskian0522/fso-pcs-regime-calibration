@@ -1,0 +1,6 @@
+﻿Strategy,Goodput (bit per complex symbol),Over-selection failure rate/%,Conservative-withholding rate/%,Whole-frame failure rate/%
+Fixed rate,2.065,47.6,0.0,56.1
+Persistence,2.813,21.2,3.2,33.0
+GRU point prediction,3.006,15.6,1.9,26.1
+"Residual-calibrated back-off (per-regime, known labels, qcal = 0.90)",3.015,3.5,4.0,16.0
+Genie (surrogate achievable-rate reference upper bound),3.540,0.0,0.9,9.4

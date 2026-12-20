@@ -1,0 +1,6 @@
+﻿Method,Overall RMSE/dB,MAE/dB,Weak,Moderate,Strong,Very strong
+KF(1st),2.816,1.891,0.439,3.310,3.681,2.653
+Linear AR,2.545,1.683,0.467,3.144,3.233,2.315
+AR-KF,2.547,1.690,0.466,3.115,3.240,2.353
+Persistence,2.816,1.890,0.439,3.310,3.680,2.651
+GRU (5-seed ensemble),2.214,1.368,0.415,3.018,2.852,1.478

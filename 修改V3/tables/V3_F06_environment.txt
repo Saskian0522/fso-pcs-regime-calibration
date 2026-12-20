@@ -1,0 +1,6 @@
+MATLAB 25.2.0.2998904 (R2025b) / PCWIN64
+GPU detected: 1 (NVIDIA GeForce MX450) -- FORCED CPU, unused
+Protocol: interleaved randomized order, 9 rounds, median with IQR, paired signrank vs GRU
+Training: cpu, 100 epochs, batch 128, lr 0.010 x0.5/40, 1 seed(s) per net
+(A) timeit single W=10 sequence; (B) 200-frame real-time loop; (C) 1080-frame batch
+60 Hz frame budget = 16.67 ms

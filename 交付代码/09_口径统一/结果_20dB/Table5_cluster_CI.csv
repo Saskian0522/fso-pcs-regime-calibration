@@ -1,0 +1,6 @@
+﻿level_code,level,coverage_pct,coverage_ci95_lo,coverage_ci95_hi,failure_pct,failure_ci95_lo,failure_ci95_hi
+1,weak,86.3,80.0,92.59,1.11,0.37,1.85
+2,moderate,90.74,86.67,94.07,7.78,4.44,11.85
+3,strong,88.52,83.7,91.48,17.41,12.59,23.33
+4,very strong,87.04,80.37,92.22,37.78,28.15,45.93
+0,overall,88.15,85.37,90.65,16.02,9.72,23.43

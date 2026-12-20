@@ -1,0 +1,2 @@
+n_total,n_paired,n_missing_pcs,n_missing_mcs,n_missing_any,pcs_ok_540,mcs_ok_540,pcs_missing,mcs_missing,succ_diff_min_pp,succ_diff_max_pp,gain_min_pct,gain_max_pct,snr_paired_mean,snr_missing_mean,snr_all_mean
+540,454,57,86,86,281,280,57,86,-15.740740740740744,10.74074074074074,-15.062854885143661,53.05142760601485,7.94563400356213,-7.373366173716117,5.505941382736336

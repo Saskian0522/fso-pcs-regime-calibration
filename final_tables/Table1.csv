@@ -1,0 +1,23 @@
+﻿Category,Parameter,Value
+Turbulence channel,Wavelength ; outer/inner scale L₀/l₀,1550 nm; 10 m / 0.1 mm
+Turbulence channel,Receiving aperture Dap;,10 mm
+Turbulence channel,input beam waist win,3.8 mm
+Turbulence channel,SMF-28 mode-field radius wfib; coupling-lens focal length f,5.2 µm; 40 mm
+Turbulence channel,Phase-screen grid / physical window,512×512 / 12 mm (δ ≈ 23.4 µm)
+Turbulence channel,Phase-screen time step (generation),240 Hz
+Turbulence channel,Frame rate,60 Hz (16.7 ms)
+Turbulence channel,Coherence diameter r₀ (weak/moderate/strong/very strong),20 / 5 / 2 / 1 mm
+Turbulence channel,Equivalent link length L,1 km (horizontal path)
+Turbulence channel,Equivalent   (weak/moderate/strong/very strong),9.8×10⁻¹⁴ / 9.8×10⁻¹³ / 4.5×10⁻¹² / 1.4×10⁻¹¹ m−2/3
+Turbulence channel,Rytov variance σR² (four regimes),1.9 / 20 / 90 / 286
+Turbulence channel,Equivalent wind speed v,0.50 / 0.20 / 0.10 / 0.059 m/s
+Turbulence channel,Design coherence time τdesign = r₀/v,40 / 25 / 20 / 17 ms
+Turbulence channel,Turbulence-free reference SNR  (same for four regimes),20 dB
+Dataset,Average/minimum SNR (dB),"19.4/17.5, 14.3/−4.4, 7.1/−7.9, 1.2/−9.8"
+Dataset,"Scintillation index SI (test set, frame level)",0.008 / 0.343 / 1.122 / 1.527
+Dataset,Adjacent-frame |ΔSNR| (dB),0.32/2.32/2.85/2.12
+Dataset,"Empirical autocorrelation time τc  (test set, frames)",1.03/2.26/3.35/7.23
+Dataset,"First-order autocorrelation ρ1  (test set, empirical)",0.38 / 0.64 / 0.74 / 0.87
+Dataset,P(SNR < 5 dB)/%,0/3.7/35.2/73.0%
+Dataset,Number of independent realizations (train/validation/test),25 (16/4/5)
+Dataset,Frames per realization; number of samples,64; 3456/864/1080

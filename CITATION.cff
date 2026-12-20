@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the associated manuscript."
+title: "Frame-Level SNR Prediction and Regime-Conditioned Residual-Quantile Back-off for Probabilistic Constellation Shaping in Free-Space Optical Links"
+authors:
+  - family-names: Zhang
+    given-names: Ke
+  - family-names: Zhang
+    given-names: Xiaofang
+  - family-names: Zhang
+    given-names: Qianwu
+    email: zhangqianwu@shu.edu.cn
+year: 2026
+version: 1.0.0
+repository-code: "https://github.com/Saskian0522/fso-pcs-regime-calibration"
+keywords:
+  - free-space optical communication
+  - probabilistic constellation shaping
+  - SNR prediction
+  - residual-quantile calibration
+  - gated recurrent unit
